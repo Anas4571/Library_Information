@@ -1,0 +1,108 @@
+#side_bar_1{
+    background-color:#e6f2ff;
+    padding:50px;
+    width:300px;
+    height:500px;
+}
+#side_bar_2{
+    background-color:#e6f2ff;
+    padding:50px;
+    width:300px;
+    height:575px;
+}
+#main_content_1{
+    background-color:#e6e6e6;
+    padding:100px;
+    width:1000px;
+    height:500px;
+}
+
+#main_content_2{
+    background-color:#e6e6e6;
+    padding:100px;
+    width:1000px;
+    height:575px;
+}
+
+#view_profile{
+    background-color:#ffd9b3;
+    padding:50px;
+    width:450px;
+    height:350px;
+}
+
+#change_password{
+    background-color:#ffd9b3;
+    padding:50px;
+    width:300px;
+    height:300px;
+}
+
+.card1{
+    position:absolute;
+    top:180px;
+    left:20px;
+}
+
+.card2{
+    position:absolute;
+    top:180px;
+    left:340px;
+}
+
+.card3{
+    position:absolute;
+    top:180px;
+    left:660px;
+}
+
+.card4{
+    position:absolute;
+    top:180px;
+    left:980px;
+}
+
+.card5{
+    position:absolute;
+    top:360px;
+    left:20px;
+}
+
+#reg_users{
+    background-color:#ffd9b3;
+    padding:50px;
+    width:300px;
+    height:300px;
+
+}
+
+#cat_table{
+    position:relative;
+    width:50%;
+    left:300px;
+
+}
+
+#add_book{
+    background-color:#ffd9b3;
+    padding:50px;
+    width:500px;
+    height:450px;
+
+}
+
+#add_cat{
+    background-color:#ffd9b3;
+    padding:50px;
+    width:500px;
+    height:250px;
+
+}
+
+#issue_book{
+    background-color:#ffd9b3;
+    padding:50px;
+    width:500px;
+    height:450px;
+
+}

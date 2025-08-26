@@ -1,0 +1,12 @@
+<?php
+
+require_once "connect.php";
+//   $id = $_SESSION['id'];
+$query = "update admins set name='$_POST[name]',email='$_POST[email]',mobile='$_POST[mobile]'";
+$result = mysqli_query($connection, $query);
+
+?>
+<script type="text/javascript">
+  alert("Updated successfully...");
+  window.location.herf = "admin_dashboard.php";
+</script>
